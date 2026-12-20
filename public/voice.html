@@ -1,0 +1,52 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <meta name="theme-color" content="#062c68">
+  <title>Sarvam voice call · Paytm TrustShield</title>
+  <link rel="stylesheet" href="/styles.css">
+</head>
+<body>
+  <header class="topbar">
+    <a class="brand" href="/" aria-label="TrustShield home"><span class="brand-mark">P</span><span>Paytm <b>TrustShield</b></span></a>
+    <nav aria-label="Main navigation"><a href="/">Home</a><a href="/scam-check.html">Scam check</a><a href="/recovery.html">Recovery</a><a class="active" href="/voice.html">Voice call</a></nav>
+    <div class="status-pill"><span class="pulse"></span> Shield is active</div>
+  </header>
+  <main>
+    <section class="page-intro">
+      <p class="eyebrow">SARVAM AI VOICE AGENT</p>
+      <h1>Talk it through, in your language.</h1>
+      <p>Request a one-time AI callback to help you verify your intent and understand the next step. This calls the phone number you enter; it is not an emergency service.</p>
+    </section>
+    <section class="section voice-section page-section">
+      <div class="voice-card">
+        <div class="voice-icon" aria-hidden="true">♫</div>
+        <div class="voice-content">
+          <p class="eyebrow">ONE-TO-ONE CALLBACK</p>
+          <h2>Get a TrustShield voice check.</h2>
+          <p class="section-copy">The Sarvam-configured TrustShield agent will call the number below. It must already be set up in your Sarvam Voice Agents workspace.</p>
+          <div id="voice-config-status" class="voice-config-status" role="status">Checking Sarvam configuration…</div>
+          <form id="voice-form" class="voice-form">
+            <label for="voice-phone">Your phone number (include country code)</label>
+            <input id="voice-phone" type="tel" inputmode="tel" autocomplete="tel" required pattern="\+[1-9][0-9]{7,14}" placeholder="+919876543210">
+            <label for="voice-language">Call language</label>
+            <select id="voice-language">
+              <option>Hindi</option><option>English</option><option>Marathi</option><option>Tamil</option>
+              <option>Telugu</option><option>Bengali</option><option>Kannada</option><option>Gujarati</option>
+            </select>
+            <label class="voice-consent"><input id="voice-consent" type="checkbox" required> I control this number or have permission to call it, and consent to Sarvam processing my phone number and this call.</label>
+            <p class="voice-warning">This may incur usage charges on your Sarvam account. The agent must never ask for your UPI PIN or OTP. Only request a call to yourself or someone who has explicitly agreed.</p>
+            <button id="voice-call-button" class="button button-primary" type="submit">Request AI callback <span>↗</span></button>
+          </form>
+          <div id="voice-result" class="voice-result" role="status" aria-live="polite"></div>
+        </div>
+      </div>
+      <div class="tip-card"><b>Need immediate fraud help?</b><p>Don't wait for an AI call. Call India's cyber-fraud helpline <a href="tel:1930">1930</a> now and contact your bank using its official app or card.</p></div>
+    </section>
+  </main>
+  <footer><span class="brand"><span class="brand-mark">P</span><span>Paytm <b>TrustShield</b></span></span><p>Safety you can see. Confidence you can feel.</p><small>Powered by your Sarvam Voice Agents configuration. A request accepted by Sarvam does not guarantee connection.</small></footer>
+  <div id="toast" class="toast" role="status" aria-live="polite"></div>
+  <script src="/app.js" defer></script>
+</body>
+</html>

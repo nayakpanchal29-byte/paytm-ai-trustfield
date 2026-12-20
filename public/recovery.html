@@ -1,0 +1,50 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <meta name="theme-color" content="#062c68">
+  <title>Recovery · Paytm TrustShield</title>
+  <link rel="stylesheet" href="/styles.css">
+</head>
+<body>
+  <header class="topbar">
+    <a class="brand" href="/" aria-label="TrustShield home"><span class="brand-mark">P</span><span>Paytm <b>TrustShield</b></span></a>
+    <nav aria-label="Main navigation"><a href="/">Home</a><a href="/scam-check.html">Scam check</a><a class="active" href="/recovery.html">Recovery</a><a href="/voice.html">Voice call</a></nav>
+    <div class="status-pill"><span class="pulse"></span> Shield is active</div>
+  </header>
+  <main>
+    <section class="page-intro">
+      <p class="eyebrow">IF YOU ALREADY PAID</p>
+      <h1>Every minute matters.</h1>
+      <p>Create a private case on this device, track each action, and download an evidence summary. This app does not contact a bank or submit a report for you.</p>
+    </section>
+    <section id="recovery" class="section recovery-section page-section">
+      <div class="recovery-card">
+        <div class="recovery-art"><div class="recovery-ring">↗</div><span class="spark spark-a">✳</span><span class="spark spark-b">✳</span></div>
+        <div class="recovery-content">
+          <p class="eyebrow">CREATE A LOCAL CASE</p>
+          <h2>Let's organize your next steps.</h2>
+          <p class="section-copy">Use the direct 1930 dialer and official cybercrime portal links in your checklist.</p>
+          <form id="recovery-form" class="recovery-form">
+            <label class="paid-confirm"><input id="confirmed-paid" type="checkbox" required> I confirm the payment has already been sent.</label>
+            <div class="recovery-fields">
+              <label>Amount paid (₹)<input id="recovery-amount" type="number" min="0.01" max="100000000" step="0.01" required placeholder="e.g. 4999"></label>
+              <label>Recipient / merchant<input id="recovery-recipient" type="text" maxlength="120" required placeholder="Name shown in your payment app"></label>
+              <label>Transaction reference / UTR <span>(optional)</span><input id="recovery-reference" type="text" maxlength="100" placeholder="Find this in your payment history"></label>
+              <label>When did you pay? <span>(optional)</span><input id="recovery-paid-at" type="datetime-local"></label>
+            </div>
+            <p class="local-privacy">Saved as plain text in this app's local <code>data</code> folder. Don't enter your PIN, OTP, password, or full account/card number.</p>
+            <button id="recovery-button" class="button button-primary" type="submit">Create my recovery case <span>→</span></button>
+            <div id="recovery-result" class="recovery-result" aria-live="polite"></div>
+          </form>
+        </div>
+      </div>
+      <div id="recovery-cases" class="recovery-cases" aria-live="polite"></div>
+    </section>
+  </main>
+  <footer><span class="brand"><span class="brand-mark">P</span><span>Paytm <b>TrustShield</b></span></span><p>Safety you can see. Confidence you can feel.</p><small>Hackathon demo · Recovery steps are informational; contact your bank and authorities directly.</small></footer>
+  <div id="toast" class="toast" role="status" aria-live="polite"></div>
+  <script src="/app.js" defer></script>
+</body>
+</html>

@@ -1,0 +1,5 @@
+data/recovery-cases.json
+data/recovery-cases.json.tmp
+.env
+.env.*
+!.env.example

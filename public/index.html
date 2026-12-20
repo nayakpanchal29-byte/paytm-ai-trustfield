@@ -1,0 +1,78 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <meta name="theme-color" content="#062c68">
+  <title>Paytm TrustShield</title>
+  <link rel="stylesheet" href="/styles.css">
+</head>
+<body>
+  <header class="topbar">
+    <a class="brand" href="/" aria-label="TrustShield home"><span class="brand-mark">P</span><span>Paytm <b>TrustShield</b></span></a>
+    <nav aria-label="Main navigation"><a class="active" href="/">Home</a><a href="/scam-check.html">Scam check</a><a href="/recovery.html">Recovery</a><a href="/voice.html">Voice call</a></nav>
+    <div class="status-pill"><span class="pulse"></span> Shield is active</div>
+  </header>
+  <main>
+    <section class="hero">
+      <div>
+        <p class="eyebrow">TRUST, MADE VISIBLE</p>
+        <h1>Protection that<br><span>has your back.</span></h1>
+        <p class="hero-copy">A suspicious payment? We help you pause, understand the risk, and take your next step.</p>
+        <a class="text-link" href="#protection">See how you're protected <span>↓</span></a>
+      </div>
+      <div class="hero-orbit"><div class="orbit orbit-one"></div><div class="orbit orbit-two"></div><div class="shield-icon">✓</div><span class="orbit-dot"></span></div>
+      <div class="hero-note"><span class="note-icon">✳</span><span><b>Fast by design</b><small>Risk checks happen before the payment.</small></span></div>
+    </section>
+
+    <section id="protection" class="section payment-section">
+      <div class="section-heading"><div><p class="eyebrow">DURING YOUR PAYMENT</p><h2>A moment to make<br>the safer choice.</h2></div><span class="live-label"><span class="pulse"></span> Live demo</span></div>
+      <article class="payment-card">
+        <div class="payment-main">
+          <div class="payment-top"><span class="merchant-icon">⚡</span><span class="demo-label">PAYMENT NEEDS A CHECK</span><span class="more">•••</span></div>
+          <p class="muted">Requested payment</p><div class="amount">₹4,999</div><p class="recipient">QuickPower Services <span class="unverified">Unverified</span></p>
+          <div class="risk-meter"><div class="risk-caption"><span>Risk score</span><b><span id="risk-score">94</span><small> / 100</small></b></div><div class="meter"><span id="meter-fill"></span></div><div class="risk-label">High risk · please pause</div></div>
+          <div id="signals" class="signals"></div>
+          <div class="payment-actions"><button id="verify-button" class="button button-primary">Verify official biller <span>↗</span></button><button id="cancel-button" class="button button-quiet">Cancel payment</button></div>
+          <p class="privacy-note"><span>🔒</span> Your payment hasn't been sent.</p>
+        </div>
+        <aside class="payment-aside"><div class="warning-symbol">!</div><p class="hindi">यह भुगतान संदिग्ध हो सकता है।</p><p class="aside-copy">This recipient isn't a verified electricity provider. Urgent messages are a common scam tactic.</p><div class="aside-divider"></div><div class="advice"><span>01</span><p><b>Don't rush</b><small>Real billers won't ask you to pay through urgent links.</small></p></div><div class="advice"><span>02</span><p><b>Check the source</b><small>Open your official electricity provider's app or website.</small></p></div></aside>
+      </article>
+    </section>
+
+    <section id="scam-check" class="section tools-section">
+      <div class="section-heading"><div><p class="eyebrow">BEFORE YOU PAY</p><h2>Not sure about a message?</h2><p class="section-copy">Paste it here. We'll check for common scam signals—right on this device.</p></div><span class="tool-emoji">✳</span></div>
+      <form id="scam-form" class="checker-card"><label for="message">Message, link, or payment request</label><textarea id="message" rows="3" placeholder="Paste a suspicious SMS or payment message..." maxlength="5000">URGENT: Pay immediately or your electricity will be disconnected. Verify now: https://electricity-bill-update.com</textarea><div class="checker-bottom"><span>Demo checks urgency and suspicious link patterns.</span><button class="button button-dark" type="submit">Check this message <span>→</span></button></div><div id="check-result" class="inline-result" aria-live="polite"></div></form>
+    </section>
+
+    <section id="recovery" class="section recovery-section">
+      <div class="recovery-card">
+        <div class="recovery-art"><div class="recovery-ring">↗</div><span class="spark spark-a">✳</span><span class="spark spark-b">✳</span></div>
+        <div class="recovery-content">
+          <p class="eyebrow">IF YOU ALREADY PAID</p>
+          <h2>Every minute matters.<br>Let's act now.</h2>
+          <p class="section-copy">Create a private case on this device, track each action, and download a transaction evidence summary to take to your bank or the official cybercrime portal.</p>
+          <form id="recovery-form" class="recovery-form">
+            <label class="paid-confirm"><input id="confirmed-paid" type="checkbox" required> I confirm the payment has already been sent.</label>
+            <div class="recovery-fields">
+              <label>Amount paid (₹)<input id="recovery-amount" type="number" min="0.01" max="100000000" step="0.01" required placeholder="e.g. 4999"></label>
+              <label>Recipient / merchant<input id="recovery-recipient" type="text" maxlength="120" required placeholder="Name shown in your payment app"></label>
+              <label>Transaction reference / UTR <span>(optional)</span><input id="recovery-reference" type="text" maxlength="100" placeholder="Find this in your payment history"></label>
+              <label>When did you pay? <span>(optional)</span><input id="recovery-paid-at" type="datetime-local"></label>
+            </div>
+            <p class="local-privacy">Saved as plain text in this app's local <code>data</code> folder. Don't enter your PIN, OTP, password, or full account/card number.</p>
+            <button id="recovery-button" class="button button-primary" type="submit">Create my recovery case <span>→</span></button>
+            <div id="recovery-result" class="recovery-result" aria-live="polite"></div>
+          </form>
+        </div>
+      </div>
+      <div id="recovery-cases" class="recovery-cases" aria-live="polite"></div>
+    </section>
+
+    <section class="resource-strip"><div><span class="resource-indicator"></span><span><b>Running smoothly</b><small id="resource-summary">Checking device resources…</small></span></div><span id="resource-detail" class="resource-detail">RAM and disk check</span></section>
+  </main>
+  <footer><span class="brand"><span class="brand-mark">P</span><span>Paytm <b>TrustShield</b></span></span><p>Safety you can see. Confidence you can feel.</p><small>Hackathon demo · Risk signals and recovery steps are illustrative, not financial advice.</small></footer>
+  <div id="toast" class="toast" role="status" aria-live="polite"></div>
+  <script src="/app.js" defer></script>
+</body>
+</html>

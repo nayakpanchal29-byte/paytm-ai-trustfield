@@ -1,0 +1,14 @@
+{
+  "name": "paytm-trustshield",
+  "version": "1.0.0",
+  "private": true,
+  "description": "Local TrustShield fraud-protection demo with an MCP server",
+  "scripts": {
+    "start": "node server.js",
+    "mcp": "node mcp-server.js",
+    "test": "node --test"
+  },
+  "engines": {
+    "node": ">=20"
+  }
+}
